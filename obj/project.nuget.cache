@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "b99wZ7XNAiI=",
+  "success": true,
+  "projectFilePath": "/home/Suhrob/C#Projects/Classwork/FirstProjectAPP/FirstProjectAPP.csproj",
+  "expectedPackageFiles": [
+    "/home/Suhrob/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.3/microsoft.aspnetcore.app.ref.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
